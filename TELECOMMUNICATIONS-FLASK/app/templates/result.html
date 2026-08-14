@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Network Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="result-container">
+
+<h1>📡 Network Status Result</h1>
+
+<h2 class="danger">⚠ Network Outage Risk Detected</h2>
+
+<div class="progress-bar">
+    <div class="progress-fill" style="width: {{ risk }}%"></div>
+</div>
+
+<p class="risk-text">{{ risk }} % Risk</p>
+
+<a href="/" class="btn">← Predict Again</a>
+<a href="/history" class="btn">📊 View History</a>
+
+</div>
+
+</body>
+</html>

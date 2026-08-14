@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Prediction History</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="result-container">
+
+<h1>📊 Prediction History</h1>
+
+<table>
+<tr>
+<th>Prediction</th>
+<th>Risk %</th>
+</tr>
+
+{% for item in history %}
+<tr>
+<td>{{ item.status }}</td>
+<td>{{ item.risk }}%</td>
+</tr>
+{% endfor %}
+
+</table>
+
+<a href="/" class="btn">← Back</a>
+
+</div>
+
+</body>
+</html>

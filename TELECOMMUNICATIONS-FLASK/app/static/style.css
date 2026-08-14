@@ -1,0 +1,223 @@
+/* ===============================
+   BACKGROUND
+================================*/
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background:linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55));
+    background-image: url("https://afrocaribbeantv.com/wp-content/uploads/2025/01/tele.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    color: white;
+}
+
+/* ===============================
+   MAIN CONTAINER
+================================*/
+.container {
+    margin-top: 60px;
+    text-align: center;
+}
+
+table{
+width:100%;
+margin-top:20px;
+color:black;
+border-collapse:collapse;
+}
+
+th,td{
+    color:black;
+padding:10px;
+border-bottom:1px solid rgba(255,255,255,0.3);
+text-align:center;
+}
+
+/* ===============================
+   TITLE
+================================*/
+h1{
+    font-size: 42px;
+    font-weight: bold;
+    color: white;
+    text-shadow: 0 4px 10px rgba(0,0,0,0.8);
+}
+p{
+    color: #f1f1f1;
+    font-size: 18px;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.7);
+}
+
+/* ===============================
+   GLASS CARD
+================================*/
+form {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(15px);
+    padding: 30px;
+    border-radius: 15px;
+    width: 320px;
+    margin: auto;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+}
+
+/* ===============================
+   INPUT BOXES
+================================*/
+input {
+    display: block;
+    margin: 12px auto;
+    padding: 12px;
+    width: 260px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    background: rgba(255,255,255,0.9);
+}
+
+/* Glow on focus */
+input:focus {
+    box-shadow: 0 0 10px #00dbde;
+}
+
+/* ===============================
+   BUTTON
+================================*/
+button {
+    margin-top: 15px;
+    padding: 12px 20px;
+    background: linear-gradient(90deg,#36d1dc,#5b86e5);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(90deg,#ff9966,#ff5e62);
+}
+
+/* ===============================
+   RESULT MESSAGE
+================================*/
+h2 {
+    margin-top: 30px;
+    font-size: 28px;
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Success color */
+.success {
+    color: #22c55e;
+}
+
+/* Warning color */
+.danger {
+    color: #ff4d4d;
+}
+.result-container{
+    width:420px;
+    margin:120px auto;
+    padding:40px;
+
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(12px);
+
+    border-radius:15px;
+    text-align:center;
+
+    box-shadow:0 10px 35px rgba(0,0,0,0.4);
+}
+.btn{
+    display:inline-block;
+    padding:10px 20px;
+    background:linear-gradient(90deg,#00c6ff,#0072ff);
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+}
+.progress-bar{
+    width:100%;
+    height:18px;
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+    margin:20px 0;
+}
+
+.progress-fill{
+    height:100%;
+    background:#2ecc71;
+}
+h1{
+    color:white;
+    text-shadow:0 3px 8px rgba(0,0,0,0.8);
+}
+
+.danger{
+    color:#ff4d4d;
+    font-weight:bold;
+}
+
+.risk-text{
+    color:white;
+    font-size:18px;
+    font-weight:bold;
+}
+
+/* ===============================
+   ANIMATION
+================================*/
+@keyframes fadeIn {
+    from {opacity:0; transform:translateY(10px);}
+    to {opacity:1; transform:translateY(0);}
+}
+
+
+/* ================= RISK METER ================= */
+
+.meter {
+    width: 350px;
+    height: 30px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 20px;
+    margin: 25px auto;
+    overflow: hidden;
+}
+
+#riskBar {
+    height: 100%;
+    width: 0%;
+    transition: width 1.5s ease-in-out;
+}
+
+/* ================= BACK BUTTON ================= */
+
+.backBtn {
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(90deg,#36d1dc,#5b86e5);
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+/* ================= LOADING SPINNER ================= */
+
+.loader {
+    border: 6px solid rgba(255,255,255,0.2);
+    border-top: 6px solid #00dbde;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    animation: spin 1s linear infinite;
+    margin: 20px auto;
+}
+
+@keyframes spin {
+    100% { transform: rotate(360deg); }
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Telecom Network Outage Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<script>
+function showLoader(){
+    document.querySelector("form").style.display="none";
+    document.getElementById("loading").style.display="block";
+}
+</script>
+<body>
+<div class="container">
+    <h1>📡 Telecom Network Outage Prediction</h1>
+    <p style="opacity:0.8;">AI-powered Telecom Monitoring System</p>
+
+   <form action="/predict" method="post" onsubmit="showLoader()">
+        <input type="number" step="any" name="traffic" placeholder="Traffic Volume" required>
+        <input type="number" step="any" name="users" placeholder="Active Users" required>
+        <input type="number" step="any" name="packet_loss" placeholder="Packet Loss (%)" required>
+        <input type="number" step="any" name="latency" placeholder="Latency (ms)" required>
+        <input type="number" step="any" name="cpu" placeholder="CPU Usage (%)" required>
+        <input type="number" step="any" name="memory" placeholder="Memory Usage (%)" required>
+        <input type="number" step="any" name="error" placeholder="Error Rate" required>
+        <button type="submit">Predict</button>
+    </form>
+    <div id="loading" style="display:none;">
+    <div class="loader"></div>
+    <h3>Analyzing Network Data...</h3>
+</div>
+
+    {% if prediction_text %}
+    {% if "High Risk" in prediction_text %}
+        <h2 class="danger">{{ prediction_text }}</h2>
+    {% else %}
+        <h2 class="success">{{ prediction_text }}</h2>
+    {% endif %}
+{% endif %}
+</div>
+</body>
+</html>
